@@ -114,7 +114,7 @@ While the code is AGPLv3, we offer **Enterprise Support & Commercial Licensing**
 *   Custom LLM Integration (Bedrock, Azure, Local Llama)
 *   Priority Roadmap Access
 
-**Contact Sales:** [sales@yourdomain.com](mailto:sales@yourdomain.com)
+**Contact Sales:** [farukeniscetinkaya@gmail.com](mailto:farukeniscetinkaya@gmail.com)
 
 ---
 
